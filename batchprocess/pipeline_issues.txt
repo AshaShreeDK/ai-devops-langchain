@@ -1,0 +1,5 @@
+Jenkins pipeline completed successfully.
+Terraform apply failed due to permission issues.
+Docker image build took too long.
+Kubernetes deployment failed and pods crashed.
+Pipeline stuck waiting for executor.

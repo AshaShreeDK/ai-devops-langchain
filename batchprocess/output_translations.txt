@@ -1,0 +1,15 @@
+
+Original: Server CPU usage is high.
+Kannada: ಸರ್ವರ್ ಸಿಪಿಯು ಬಳಕೆ ಹೆಚ್ಚಾಗಿದೆ.
+Telugu: సర్వర్ CPU వినియోగం అధికంగా ఉంది.
+Hindi: सर्वर सीपीयू उपयोग अधिक है।
+
+Original: Deployment failed during rollout.
+Kannada: ನಿರ್ವಹಣೆಯ ಸಮಯದಲ್ಲಿ ತೆರೆದಿಡಲು ವೈಫಲ್ಯವಾಯಿತು.
+Telugu: డిప్లాయ్‌మెంట్ రోల్‌అవుట్ సమయంలో విఫలమైంది.
+Hindi: रोलआउट के दौरान तैनाती विफल हो गई।
+
+Original: Disk space is running low.
+Kannada: ಡಿಸ್ಕ್ ಸ್ಥಳ ಕಡಿಮೆ ಇರುತ್ತಿದೆ.
+Telugu: డిస్క్ స్థలం తక్కువగా ఉంది.
+Hindi: डिस्क स्पेस कम चल रहा है।
