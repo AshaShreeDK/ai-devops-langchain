@@ -1,0 +1,9 @@
+google-genai
+python-dotenv
+groq
+langchain
+langchain-groq
+streamlit
+openai
+langchain-openai
+langchain.prompts
