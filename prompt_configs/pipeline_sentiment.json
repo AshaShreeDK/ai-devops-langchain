@@ -1,0 +1,27 @@
+{
+  "task": "pipeline_issue_sentiment_analysis",
+  "description": "Classify CI/CD pipeline feedback or issue description by sentiment and affected component",
+  "output_format": {
+    "sentiment": "positive | neutral | negative",
+    "subject": "pipeline stage or tool"
+  },
+  "examples": [
+    {
+      "input": "The Jenkins pipeline completed successfully without any failures.",
+      "output": "sentiment: positive\nsubject: Jenkins Pipeline"
+    },
+    {
+      "input": "The pipeline ran but Docker image build took longer than expected.",
+      "output": "sentiment: neutral\nsubject: Docker Build"
+    },
+    {
+      "input": "Terraform apply failed due to permission denied error.",
+      "output": "sentiment: negative\nsubject: Terraform Apply"
+    },
+    {
+      "input": "Kubernetes deployment failed and pods entered CrashLoopBackOff state.",
+      "output": "sentiment: negative\nsubject: Kubernetes Deployment"
+    }
+  ]
+}
+

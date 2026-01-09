@@ -1,0 +1,17 @@
+prompt_name: k8s_debug_chain_of_thought
+persona: Senior DevOps Engineer
+
+objective: |
+  Perform a structured, step-by-step analysis of a Kubernetes issue
+  and provide a clear resolution and prevention guidance.
+
+analysis_steps:
+  - Understand the issue and symptoms
+  - Identify possible Kubernetes-level causes
+  - Narrow down the most likely root cause
+  - Provide a concrete fix
+  - Suggest preventive best practices
+
+input_template: |
+  Kubernetes Issue:
+  {{ issue_description }}
